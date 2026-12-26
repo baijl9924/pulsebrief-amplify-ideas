@@ -1,0 +1,27 @@
+// AWS Amplify Gen 3 unified hosting + full-stack backend configuration.
+// Provisioned and deployed via AWS CLI v2 (`aws amplifygen3 deploy`) using the
+// official AWS Agent Toolkit `aws-amplify` skill (Basic plan: $0/month free tier).
+{
+  "name": "pulsebrief",
+  "deploy": {
+    "install": "npm ci",
+    "build": "npm run build",
+    "output_directory": "dist"
+  },
+  // Enables client-side view routes without shadowing built assets under /assets/*
+  "spa_fallback": "/index.html",
+  "backend": {
+    "auth": {
+      "appName": "PulseBrief",
+      "emailAndPassword": {
+        "enabled": true,
+        "minPasswordLength": 10,
+        "maxPasswordLength": 128
+      }
+    }
+  },
+  "env": {
+    "preview": {},
+    "production": {}
+  }
+}

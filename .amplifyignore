@@ -1,0 +1,10 @@
+# Exclude demo media, test artifacts, and competition submission docs from Amplify Hosting upload
+demo.mp4
+docs/
+screenshots/
+ARTICLE_BUILDER_AWS.md
+ACTION_NEEDED.md
+scripts/record-demo.mjs
+scripts/capture-screenshots.mjs
+coverage/
+*.log
